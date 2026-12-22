@@ -2,6 +2,16 @@
 
 All notable changes to `trmnl-blade` will be documented in this file.
 
+## 3.4.8 - 2026-12-22
+
+### What's Changed
+
+* feat: bump `TRMNL_BLADE_FRAMEWORK_VERSION` to 3.4.7
+
+The release notes for the TRMNL Framework are available at: https://trmnl.com/framework/releases
+
+**Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/3.4.7...3.4.8
+
 ## 3.4.7 - 2026-11-23
 
 ### What's Changed
@@ -128,7 +138,7 @@ The release notes for the TRMNL Framework are available at: https://trmnl.com/fr
 
 ### What's Changed
 
-* feat: bump `TRMNL_BLADE_FRAMEWORK_CSS_VERSION` to 2.3.3 by @github-actions[bot] in https://github.com/bnussbau/trmnl-blade/pull/13
+* feat: bump `TRMNL_BLADE_FRAMEWORK_CSS_VERSION` to 2.3.3 by @github-actions\[bot\] in https://github.com/bnussbau/trmnl-blade/pull/13
 
 **Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/2.3.2...2.3.3
 
@@ -136,7 +146,7 @@ The release notes for the TRMNL Framework are available at: https://trmnl.com/fr
 
 ### What's Changed
 
-* feat: bump TRMNL_BLADE_FRAMEWORK_CSS_VERSION to 2.3.2 by @github-actions[bot] in https://github.com/bnussbau/trmnl-blade/pull/12
+* feat: bump TRMNL_BLADE_FRAMEWORK_CSS_VERSION to 2.3.2 by @github-actions\[bot\] in https://github.com/bnussbau/trmnl-blade/pull/12
 
 **Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/2.3.1...2.3.2
 
@@ -144,7 +154,7 @@ The release notes for the TRMNL Framework are available at: https://trmnl.com/fr
 
 ### What's Changed
 
-* feat: bump `TRMNL_BLADE_FRAMEWORK_CSS_VERSION` to 2.3.1 by @github-actions[bot] in https://github.com/bnussbau/trmnl-blade/pull/10
+* feat: bump `TRMNL_BLADE_FRAMEWORK_CSS_VERSION` to 2.3.1 by @github-actions\[bot\] in https://github.com/bnussbau/trmnl-blade/pull/10
 
 **Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/2.3.0...2.3.1
 
@@ -173,7 +183,7 @@ The release notes for the TRMNL Framework are available at: https://trmnl.com/fr
 ### What's Changed
 
 * chore: update trmnl base url
-* chore(deps): bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot[bot] in https://github.com/bnussbau/trmnl-blade/pull/9
+* chore(deps): bump dependabot/fetch-metadata from 2.4.0 to 2.5.0 by @dependabot\[bot\] in https://github.com/bnussbau/trmnl-blade/pull/9
 
 **Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/2.1.0...2.1.1
 
@@ -211,7 +221,7 @@ The release notes for the TRMNL Framework are available at: https://trmnl.com/fr
   * For details, see: https://usetrmnl.com/framework
     
   
-* chore(deps): bump actions/checkout from 4 to 5 by @dependabot[bot] in https://github.com/bnussbau/trmnl-blade/pull/5
+* chore(deps): bump actions/checkout from 4 to 5 by @dependabot\[bot\] in https://github.com/bnussbau/trmnl-blade/pull/5
   
 
 **Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/1.2.1...2.0.0
