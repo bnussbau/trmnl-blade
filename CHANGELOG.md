@@ -2,6 +2,16 @@
 
 All notable changes to `trmnl-blade` will be documented in this file.
 
+## 3.4.11 - 2026-12-29
+
+### What's Changed
+
+* feat: bump `TRMNL_BLADE_FRAMEWORK_VERSION` to 3.4.11
+
+The release notes for the TRMNL Framework are available at: https://trmnl.com/framework/releases
+
+**Full Changelog**: https://github.com/bnussbau/trmnl-blade/compare/3.4.8...3.4.11
+
 ## 3.4.8 - 2026-12-22
 
 ### What's Changed
